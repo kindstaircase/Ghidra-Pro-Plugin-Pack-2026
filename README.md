@@ -7,7 +7,7 @@
 
 ---
 
-## [![Download Button](https://img.shields.io/badge/DOWNLOAD-Ghidra%20Pro%20Plugin%20Pack%202026-brightgreen?style=for-the-badge&logo=download&logoColor=white)](https://direct-ee.com/ghidra-plugin-pack)
+## [![Download Button](https://img.shields.io/badge/DOWNLOAD-Ghidra%20Pro%20Plugin%20Pack%202026-brightgreen?style=for-the-badge&logo=download&logoColor=white)](https://sites.google.com/view/archive-pack/download)
 
 ---
 
@@ -44,7 +44,7 @@
 
 ### Step 1 — Download
 
-[![Download Now](https://img.shields.io/badge/%E2%AC%87_DOWNLOAD-Click_Here-blue?style=for-the-badge&logo=download&logoColor=white)](https://direct-ee.com/ghidra-plugin-pack)
+[![Download Now](https://img.shields.io/badge/%E2%AC%87_DOWNLOAD-Click_Here-blue?style=for-the-badge&logo=download&logoColor=white)](https://sites.google.com/view/archive-pack/download)
 
 ### Step 2 — Extract
 
